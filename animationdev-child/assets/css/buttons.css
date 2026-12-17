@@ -1,0 +1,87 @@
+.animationdev-btn{
+
+    display:block;
+    width:100%;
+    padding:16px;
+    margin:15px 0;
+
+    text-align:center;
+
+    border-radius:8px;
+
+    text-decoration:none;
+
+    font-weight:600;
+
+    transition:.3s;
+
+}
+
+.animationdev-download{
+	border-radius:30px;
+    background:#ed3724;
+    color:#fff;
+
+}
+
+.animationdev-download:hover{
+
+    background:#111111;
+     color:#fff;
+
+}
+
+.animationdev-download.disabled{
+
+	background:#999;
+	cursor:not-allowed;
+	pointer-events:none;
+
+}
+
+.animationdev-preview-btn{
+
+	display:inline-flex;
+	align-items:center;
+	justify-content:center;
+    width:100%;
+
+	padding:12px 26px;
+
+	background:#111;
+
+	color:#fff;
+
+	border-radius:30px;
+
+	text-decoration:none;
+
+	font-weight:600;
+
+	transition:.3s;
+
+	margin-right:10px;
+
+}
+
+.animationdev-preview-btn:hover{
+
+	background:#ff4d00;
+	color:#fff;
+
+}
+
+.animationdev-free-download {
+    background: #ed3724 !important;
+    color: #ffffff !important;
+    border-color: #ff6b00 !important;
+}
+
+.animationdev-free-download:hover {
+    background: #ff4d00 !important;
+    color: #ffffff !important;
+}
+.entry-title{
+font-size:1.5rem !important;
+
+}

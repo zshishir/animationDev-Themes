@@ -1,0 +1,252 @@
+/* ==========================================================
+   AnimationDev Responsive CSS
+   ========================================================== */
+
+
+/* ---------- Large Laptop ---------- */
+
+@media (max-width:1400px){
+
+.animationdev-container{
+    width:95%;
+}
+
+.hero-title{
+    font-size:56px;
+}
+
+}
+
+
+/* ---------- Laptop ---------- */
+
+@media (max-width:1200px){
+
+.animationdev-container{
+    width:95%;
+}
+
+.hero-title{
+    font-size:48px;
+}
+
+.hero-text{
+    font-size:18px;
+}
+
+.woocommerce ul.products{
+    grid-template-columns:repeat(3,1fr);
+}
+
+.quote-grid{
+    grid-template-columns:1fr;
+    gap:40px;
+}
+
+}
+
+
+/* ---------- Tablet ---------- */
+
+@media (max-width:992px){
+
+.animationdev-container{
+    width:92%;
+}
+
+.hero-section{
+    min-height:85vh;
+}
+
+.hero-title{
+    font-size:42px;
+}
+
+.hero-text{
+    font-size:17px;
+}
+
+.hero-buttons{
+    flex-wrap:wrap;
+}
+
+.hero-primary,
+.hero-secondary{
+    width:100%;
+    text-align:center;
+}
+
+.woocommerce ul.products{
+    grid-template-columns:repeat(2,1fr);
+}
+
+.quote-grid{
+    grid-template-columns:1fr;
+}
+
+.quote-form-box{
+    padding:30px;
+}
+
+.quote-details{
+    order:2;
+}
+
+.quote-form-box{
+    order:1;
+}
+
+}
+
+
+/* ---------- Mobile ---------- */
+
+@media (max-width:768px){
+
+.animationdev-container{
+    width:92%;
+}
+
+.hero-section{
+    text-align:center;
+    min-height:80vh;
+}
+
+.hero-content{
+    max-width:100%;
+}
+
+.hero-title{
+    font-size:34px;
+    line-height:1.2;
+}
+
+.hero-text{
+    font-size:16px;
+}
+
+.hero-rating{
+    font-size:15px;
+}
+
+.hero-buttons{
+    display:flex;
+    flex-direction:column;
+}
+
+.hero-primary,
+.hero-secondary{
+    width:100%;
+}
+
+.quote-wrapper{
+    padding:60px 20px;
+}
+
+.quote-form-box{
+    padding:25px;
+}
+
+.quote-details h2{
+    font-size:30px;
+}
+
+.quote-services div{
+    font-size:17px;
+}
+
+.woocommerce ul.products{
+    grid-template-columns:1fr;
+    gap:25px;
+}
+
+.animationdev-card{
+    max-width:100%;
+}
+
+.animationdev-buttons{
+    width:90%;
+}
+
+.animationdev-content h3{
+    font-size:18px;
+}
+
+.animationdev-price{
+    font-size:16px;
+}
+
+}
+
+
+/* ---------- Small Mobile ---------- */
+
+@media (max-width:480px){
+
+.hero-section{
+    min-height:75vh;
+}
+
+.hero-title{
+    font-size:28px;
+}
+
+.hero-text{
+    font-size:15px;
+}
+
+.hero-subtitle{
+    font-size:12px;
+    padding:8px 18px;
+}
+
+.hero-primary,
+.hero-secondary{
+    padding:15px 20px;
+    font-size:15px;
+}
+
+.quote-form-box{
+    padding:20px;
+}
+
+.quote-form-box input,
+.quote-form-box select,
+.quote-form-box textarea{
+
+    padding:14px;
+    font-size:15px;
+
+}
+
+.quote-form-box button{
+
+    width:100%;
+
+}
+
+.quote-services div{
+
+    font-size:16px;
+
+}
+
+.quote-details h2{
+
+    font-size:26px;
+
+}
+
+.woocommerce ul.products{
+
+    gap:20px;
+
+}
+
+.animationdev-badge{
+
+    font-size:11px;
+
+}
+
+}
